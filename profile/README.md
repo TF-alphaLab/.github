@@ -14,7 +14,7 @@
 
 我们相信，真正有价值的智能，来自严谨的问题定义、可复现的工程实现，以及对「人与世界如何相互理解」这一问题的持续追问。
 
-<img src="https://raw.githubusercontent.com/TF-alphaLab/.github/main/profile/assets/pulse-divider.svg" alt="" width="100%">
+<img src="https://raw.githubusercontent.com/TF-alphaLab/.github/main/profile/assets/pulse-divider.svg?v=3" alt="" width="100%">
 
 ## 研究方向 · Research Directions
 
@@ -36,7 +36,7 @@
 
 在认知科学与神经科学的交叉处，探索机器智能的心智坐标。我们研究意识与心智的表征建模、记忆与注意力机制的对应关系、脑机接口信号的语义对齐，尝试为「可解释的人机共智」提供一条兼具工程可行性与科学想象力的路径。
 
-<img src="https://raw.githubusercontent.com/TF-alphaLab/.github/main/profile/assets/pulse-divider.svg" alt="" width="100%">
+<img src="https://raw.githubusercontent.com/TF-alphaLab/.github/main/profile/assets/pulse-divider.svg?v=3" alt="" width="100%">
 
 ## 研究地图 · Research Map
 
@@ -46,7 +46,7 @@
 
 ## 研究闭环 · Research Loop
 
-<img src="https://raw.githubusercontent.com/TF-alphaLab/.github/main/profile/assets/loop.svg" alt="研究闭环：问题、数据、建模、推理、验证" width="100%">
+<img src="https://raw.githubusercontent.com/TF-alphaLab/.github/main/profile/assets/loop.svg?v=2" alt="研究闭环：问题、数据、建模、推理、验证" width="100%">
 
 我们的工作方法始终是一个闭环：**从真实问题出发 → 构建可计算的结构 → 用大模型完成推理与交互 → 在场景中验证并回流数据 → 再回到基础问题**。这也是我们理解「科研之美」的方式——每一步都可被追问，每一次迭代都更接近真相。
 
@@ -59,7 +59,7 @@
 | 大模型应用 | 如何让模型稳定、可控、真正解决问题？ | RAG / Agent 应用、评测体系、开发范式 |
 | 脑意识研究 | 心智机制能否为机器智能提供新架构？ | 意识建模实验、神经信号语义对齐、交叉研究笔记 |
 
-<img src="https://raw.githubusercontent.com/TF-alphaLab/.github/main/profile/assets/pulse-divider.svg" alt="" width="100%">
+<img src="https://raw.githubusercontent.com/TF-alphaLab/.github/main/profile/assets/pulse-divider.svg?v=3" alt="" width="100%">
 
 ## 加入我们 · Join Us
 
